@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "id": "article-41f5ae72c2097192",
+  "url": "https://mp.weixin.qq.com/s/TkdK_JI5HE3aU82GY8arcw",
+  "final_url": "https://mp.weixin.qq.com/s/TkdK_JI5HE3aU82GY8arcw",
+  "status": "fetched",
+  "title": "openJiuwen首发多模型自适应编排MoA：降本超八成，效果逼近旗舰，沉淀经验还能持续提分",
+  "accessed_at": "2026-12-15",
+  "fetched_at": "2026-12-15T09:29:54.712334+00:00",
+  "article_path": "article.md",
+  "images": [
+    {
+      "id": "image-05a102380abbb890",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/KmXPKA19gW889cR13aBX42evqQIRibKlicoCrHPEpT0tQiceNphESCa2eJTqstP8G0yqMTkeMFrOGue6kOyCKdTkA/640?wx_fmt=png&from=appmsg",
+      "status": "downloaded",
+      "path": "assets/images/image-05a102380abbb890.png",
+      "sha256": "07a6b3c6c51d530cc1cbb11bb4877bb82e5004812f2c680bb170a3173441712d"
+    },
+    {
+      "id": "image-20d5fda5fade0c4a",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/5L8bhP5dIqH9B9ESsWFUF7aSia5SO3jrwFnFbaCCqXxeKxsjlGxrX5ticNVeMRTGe6vI8NOuW33WliawoXQVArZnZZibUHfagHy8npRHfnbiaBCI/640?wx_fmt=png&from=appmsg",
+      "status": "downloaded",
+      "path": "assets/images/image-20d5fda5fade0c4a.png",
+      "sha256": "dbf9c937d35500258f11c6cdb40ba1a3c3a4961c6592411daa5098b938d30349"
+    },
+    {
+      "id": "image-4e575ac3c0a9ad6d",
+      "url": "https://mmbiz.qpic.cn/mmbiz_png/5L8bhP5dIqEf4whPficcJGLl9pNpaUhOxcl0q2Iy36XMzIKrDAsdsuibVXs0SiciaXia8RM0ajXoEHsiaz1d6jrvXJPH6jgibhjjZWsNG2YE4iaREVg/640?wx_fmt=png&from=appmsg",
+      "status": "downloaded",
+      "path": "assets/images/image-4e575ac3c0a9ad6d.png",
+      "sha256": "1ab8867a134a3aceeedbcde0ffa93f6b162ab9c7ab890a91c320084473c6d5a9"
+    },
+    {
+      "id": "image-ed10b8669797eea4",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/5L8bhP5dIqF3fuTLxxcvyDszNejJu9kmgqmHEwTpUdc4oeb3Wmqvwrc8zVsS9L5HQve4cwW3IaM8dItdtJSyCZD7Wh01lYmfQS7dtS9VaVY/640?wx_fmt=png&from=appmsg",
+      "status": "downloaded",
+      "path": "assets/images/image-ed10b8669797eea4.png",
+      "sha256": "b791de42eea6b23f4bcecd3a481aeabf0ccb5a1b2a0e2b44e06a7d8284408e1f"
+    },
+    {
+      "id": "image-afedc0b2de3af624",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/5L8bhP5dIqETmlNcibu60wIAvS9CuHtTLrS47XpBKrzuicKDU4qBV8yhuX44lxVpNJMKx5tiacwQGIIhcbkR9LNyLMj9Jq2Agk6vr7mFLjtXdA/640?wx_fmt=png&from=appmsg",
+      "status": "downloaded",
+      "path": "assets/images/image-afedc0b2de3af624.png",
+      "sha256": "e3b3aa26a2d63f5883e8ac55d81a8cf4fb5b28ec24ed2535c643178bc05015a9"
+    },
+    {
+      "id": "image-5923425b9d1a2094",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/5L8bhP5dIqFNQQu71dn9Y8JJcbMt5TxVqw0IaoXhIrHRVXcosXD2TiaRDdqcujEAPWy9Etz2lXCTBR2A5zia5ZKsPaZNyxC4EWicny20xFqA3w/640?wx_fmt=png&from=appmsg",
+      "status": "downloaded",
+      "path": "assets/images/image-5923425b9d1a2094.png",
+      "sha256": "fb9723a35bcc5c4d47287a7e93f868a25e3dc24264258972bb20ea7ecfe412df"
+    },
+    {
+      "id": "image-df2a6fe15424d0e5",
+      "url": "https://mmbiz.qpic.cn/mmbiz_png/5L8bhP5dIqGVSm2dgMW6iaNILQNBDvBG8vQtuWcribafPItg4iaELckDqBc2H1mlhOmjyCpD0tRq7ZC8qAsTo6HicPFf2ZO5WaC9MtJ5vQvVeD4/640?wx_fmt=png&from=appmsg",
+      "status": "downloaded",
+      "path": "assets/images/image-df2a6fe15424d0e5.png",
+      "sha256": "a6225518e1204d1344916be4d9c4376e2be29f5df6a108b714c9f3666a10fbbe"
+    }
+  ],
+  "method": "http",
+  "image_source_order": [
+    "https://mmbiz.qpic.cn/sz_mmbiz_png/KmXPKA19gW889cR13aBX42evqQIRibKlicoCrHPEpT0tQiceNphESCa2eJTqstP8G0yqMTkeMFrOGue6kOyCKdTkA/640?wx_fmt=png&from=appmsg",
+    "https://mmbiz.qpic.cn/sz_mmbiz_png/5L8bhP5dIqH9B9ESsWFUF7aSia5SO3jrwFnFbaCCqXxeKxsjlGxrX5ticNVeMRTGe6vI8NOuW33WliawoXQVArZnZZibUHfagHy8npRHfnbiaBCI/640?wx_fmt=png&from=appmsg",
+    "https://mmbiz.qpic.cn/mmbiz_png/5L8bhP5dIqEf4whPficcJGLl9pNpaUhOxcl0q2Iy36XMzIKrDAsdsuibVXs0SiciaXia8RM0ajXoEHsiaz1d6jrvXJPH6jgibhjjZWsNG2YE4iaREVg/640?wx_fmt=png&from=appmsg",
+    "https://mmbiz.qpic.cn/sz_mmbiz_png/5L8bhP5dIqF3fuTLxxcvyDszNejJu9kmgqmHEwTpUdc4oeb3Wmqvwrc8zVsS9L5HQve4cwW3IaM8dItdtJSyCZD7Wh01lYmfQS7dtS9VaVY/640?wx_fmt=png&from=appmsg",
+    "https://mmbiz.qpic.cn/sz_mmbiz_png/5L8bhP5dIqETmlNcibu60wIAvS9CuHtTLrS47XpBKrzuicKDU4qBV8yhuX44lxVpNJMKx5tiacwQGIIhcbkR9LNyLMj9Jq2Agk6vr7mFLjtXdA/640?wx_fmt=png&from=appmsg",
+    "https://mmbiz.qpic.cn/sz_mmbiz_png/5L8bhP5dIqFNQQu71dn9Y8JJcbMt5TxVqw0IaoXhIrHRVXcosXD2TiaRDdqcujEAPWy9Etz2lXCTBR2A5zia5ZKsPaZNyxC4EWicny20xFqA3w/640?wx_fmt=png&from=appmsg",
+    "https://mmbiz.qpic.cn/mmbiz_png/5L8bhP5dIqGVSm2dgMW6iaNILQNBDvBG8vQtuWcribafPItg4iaELckDqBc2H1mlhOmjyCpD0tRq7ZC8qAsTo6HicPFf2ZO5WaC9MtJ5vQvVeD4/640?wx_fmt=png&from=appmsg"
+  ],
+  "image_policy": "all",
+  "directory_name": "article",
+  "quality": "article-selector",
+  "published_at": null,
+  "author": "",
+  "content_sha256": "0dfef763c666af8bef4921099c57425b1e753e152e1aa5de5d80f67b3bbc86a6",
+  "validation": {
+    "status": "passed",
+    "checked_at": "2026-12-15T09:30:03.051101+00:00",
+    "checks": {
+      "directory_name": {
+        "status": "passed",
+        "errors": []
+      },
+      "image_references": {
+        "status": "passed",
+        "errors": []
+      },
+      "assets_layout": {
+        "status": "passed",
+        "errors": []
+      },
+      "metadata_consistency": {
+        "status": "passed",
+        "errors": []
+      }
+    },
+    "warnings": [],
+    "counts": {
+      "image_references": 7,
+      "downloaded_images": 7,
+      "failed_images": 0,
+      "remote_images": 0
+    },
+    "requires_review": false
+  },
+  "videos": [
+    {
+      "id": "wxv_4819718027204050949",
+      "title": "视频 1・在 WorkSwarm 中配置并使用多模型自适应编排 MoA",
+      "url": "https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&action=mpvideo&auto=0&vid=wxv_4819718027204050949",
+      "status": "downloaded",
+      "path": "assets/videos/video-01.mp4",
+      "sha256": "c4718665a60724efc9966477200e925e5b219c06bb25e578d077f8a07b4ae96a",
+      "bytes": 4414600,
+      "duration_seconds": 99,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "wxv_4819719996799238147",
+      "title": "视频 2・启用多模型自适应编排 MoA 前后的浏览器科普动画对比",
+      "url": "https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&action=mpvideo&auto=0&vid=wxv_4819719996799238147",
+      "status": "downloaded",
+      "path": "assets/videos/video-02.mp4",
+      "sha256": "1e3e8de645de33fadea0191aced55c07dd1f4a223dff50b19502f8e678ec0334",
+      "bytes": 3951191,
+      "duration_seconds": 89,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "wxv_4819722140239216647",
+      "title": "视频 3・经验沉淀优化前后的协同对比",
+      "url": "https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&action=mpvideo&auto=0&vid=wxv_4819722140239216647",
+      "status": "downloaded",
+      "path": "assets/videos/video-03.mp4",
+      "sha256": "26f484f377391ad87ec623380ab58db31a3278bffac1bee97bef292c8843efc7",
+      "bytes": 7678624,
+      "duration_seconds": 130,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}
